@@ -1,0 +1,8 @@
+{
+  // Use a versão do TypeScript do próprio projeto Angular 12
+  "typescript.tsdk": "./node_modules/typescript/lib",
+  // Desativa a aquisição automática de tipos implícitos
+  "typescript.disableAutomaticTypeAcquisition": true,
+  // Opcional: reduz diagnósticos pesados em workspaces multi-projeto
+  "typescript.suggest.completeFunctionCalls": false
+}

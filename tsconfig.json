@@ -19,12 +19,27 @@
     "lib": [
       "es2018",
       "dom"
-    ]
+    ],
+  // Bloqueia inclusão automática de tipos do @types/*; reduz ruído no editor
+  "types": [],
+    // Evita checagem de declarações de libs antigas e reduz ruído no editor
+    "skipLibCheck": true
   },
   "angularCompilerOptions": {
     "enableI18nLegacyMessageIdFormat": false,
     "strictInjectionParameters": true,
     "strictInputAccessModifiers": true,
     "strictTemplates": true
-  }
+  },
+  // Evita que o TS Server faça aquisição automática de tipos implícitos (ATA)
+  "typeAcquisition": {
+    "enable": false,
+    "exclude": ["eslint", "jasmine", "minimatch", "parse-json"]
+  },
+  // Garante que node_modules/dist não entram na análise do projeto
+  "exclude": [
+    "node_modules",
+    "dist",
+    "tmp"
+  ]
 }

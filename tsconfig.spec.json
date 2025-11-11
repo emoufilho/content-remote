@@ -3,9 +3,8 @@
   "extends": "./tsconfig.json",
   "compilerOptions": {
     "outDir": "./out-tsc/spec",
-    "types": [
-      "jasmine"
-    ]
+    // Removendo tipos explícitos para evitar que o editor tente resolver libs não instaladas
+    "types": []
   },
   "files": [
     "src/test.ts",
